@@ -1,0 +1,63 @@
+name: Deploy Paediatrics Toolkit
+
+on:
+  push:
+    branches: [master, main]
+    paths:
+      - 'paediatrics-toolkit/**'
+      - '.github/workflows/deploy-paediatrics-toolkit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout with submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: paediatrics-toolkit/package-lock.json
+
+      - name: Install dependencies
+        working-directory: paediatrics-toolkit
+        run: npm ci
+
+      - name: Build
+        working-directory: paediatrics-toolkit
+        run: npm run build
+
+      - name: Copy build to deploy folder
+        run: |
+          rm -rf paediatrics-toolkit-deploy
+          mkdir -p paediatrics-toolkit-deploy
+          cp -r paediatrics-toolkit/dist/* paediatrics-toolkit-deploy/
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          
+          # Remove old deployed files (keep .git)
+          find paediatrics-toolkit -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          
+          # Copy new build
+          cp -r paediatrics-toolkit-deploy/* paediatrics-toolkit/
+          
+          # Check if there are changes
+          if [ -n "$(git status --porcelain paediatrics-toolkit/)" ]; then
+            git add paediatrics-toolkit/
+            git commit -m "Deploy paediatrics-toolkit build [skip ci]"
+            git push
+          else
+            echo "No changes to deploy"
+          fi

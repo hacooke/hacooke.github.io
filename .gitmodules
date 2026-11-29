@@ -3,4 +3,4 @@
 	url = git@github.com:Hazza4569/web-portfolio.git
 [submodule "paediatrics-toolkit"]
 	path = paediatrics-toolkit
-	url = /home/harry/dev/paediatrics-toolkit
+	url = https://github.com/hacooke/paediatrics-toolkit.git

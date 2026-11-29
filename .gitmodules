@@ -1,6 +1,3 @@
 [submodule "web-portfolio"]
 	path = web-portfolio
 	url = git@github.com:Hazza4569/web-portfolio.git
-[submodule "paediatrics-toolkit"]
-	path = paediatrics-toolkit
-	url = /home/harry/dev/paediatrics-toolkit

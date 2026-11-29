@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <defs>
+    <style>
+      
+      .logo-text {
+        font-family: 'Varela Round', 'Quicksand', 'Arial Rounded MT Bold', sans-serif;
+        font-size: 132px;
+        fill: #3B2361;
+        stroke: #3B2361;
+        stroke-width: 5px;
+        stroke-linejoin: round;
+        letter-spacing: 0.5px;
+      }
+    </style>
+
+    <clipPath id="body-clip-3">
+      <path d="M 292 426 H 708 V 570 A 60 60 0 0 1 648 630 H 352 A 60 60 0 0 1 292 570 Z" />
+    </clipPath>
+
+    <clipPath id="lid-clip-3">
+      <path d="M 282 380 A 60 60 0 0 1 342 320 H 658 A 60 60 0 0 1 718 380 V 414 A 12 12 0 0 1 706 426 H 294 A 12 12 0 0 1 282 414 Z" />
+    </clipPath>
+
+    <clipPath id="clasp-clip-3">
+      <rect x="462" y="394" width="76" height="72" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  
+  <g transform="translate(-202, -162) scale(0.76)">
+    
+    <g id="handle-group">
+      <path d="M 366 320 V 313 A 15 15 0 0 1 381 298 H 400 V 320 Z" fill="#FEE3D5" stroke="#3B2361" stroke-width="11" stroke-linejoin="round" />
+      <path d="M 600 298 H 619 A 15 15 0 0 1 634 313 V 320 H 600 Z" fill="#FEE3D5" stroke="#3B2361" stroke-width="11" stroke-linejoin="round" />
+      <path d="M 398 320 V 290 A 56 56 0 0 1 454 234 H 546 A 56 56 0 0 1 602 290 V 320 H 568 V 290 A 22 22 0 0 0 546 268 H 454 A 22 22 0 0 0 432 290 V 320 Z" fill="#FEE3D5" stroke="#3B2361" stroke-width="11" stroke-linejoin="round" />
+      <path d="M 412 292 A 42 42 0 0 1 454 250 H 546 A 42 42 0 0 1 588 292" fill="none" stroke="#FFF6F0" stroke-width="7" stroke-linecap="round" />
+      <path d="M 578 265 A 42 42 0 0 1 595 292 V 314 H 574 V 292 A 28 28 0 0 0 568 274 Z" fill="#E5CBD4" opacity="0.7" />
+    </g>
+
+    
+    <g id="box-body">
+      <path d="M 292 426 H 708 V 570 A 60 60 0 0 1 648 630 H 352 A 60 60 0 0 1 292 570 Z" fill="#FEE3D5" />
+      <g clip-path="url(#body-clip-3)">
+        <rect x="292" y="426" width="18" height="204" fill="#FFF5EE" />
+        <path d="M 680 426 H 708 V 630 H 292 V 582 C 304 598 324 606 348 606 H 628 C 660 606 680 584 680 552 Z" fill="#E4CBD4" />
+        <rect x="292" y="426" width="416" height="18" fill="#E4CBD4" />
+        <rect x="468" y="438" width="84" height="44" rx="20" fill="#E4CBD4" />
+        <path d="M 500 578 C 500 578 455 552 455 524 C 455 510 466 501 479 501 C 488 501 496 506 500 513 C 504 506 512 501 521 501 C 534 501 545 510 545 524 C 545 552 500 578 500 578 Z" fill="#E3CBD3" />
+        <path d="M 613 491 H 621 A 5 5 0 0 1 626 496 V 512 H 642 A 5 5 0 0 1 647 517 V 525 A 5 5 0 0 1 642 530 H 626 V 546 A 5 5 0 0 1 621 551 H 613 A 5 5 0 0 1 608 546 V 530 H 592 A 5 5 0 0 1 587 525 V 517 A 5 5 0 0 1 592 512 H 608 V 496 A 5 5 0 0 1 613 491 Z" fill="#E3CBD3" />
+      </g>
+      <path d="M 292 426 H 708 V 570 A 60 60 0 0 1 648 630 H 352 A 60 60 0 0 1 292 570 Z" fill="none" stroke="#3B2361" stroke-width="11" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="box-lid">
+      <path d="M 282 380 A 60 60 0 0 1 342 320 H 658 A 60 60 0 0 1 718 380 V 414 A 12 12 0 0 1 706 426 H 294 A 12 12 0 0 1 282 414 Z" fill="#EAE4FF" />
+      <g clip-path="url(#lid-clip-3)">
+        <rect x="282" y="320" width="436" height="16" fill="#F9F7FF" />
+        <path d="M 656 320 H 718 V 426 H 662 C 674 426 682 418 682 404 V 376 C 682 346 668 326 656 320 Z" fill="#D4CBEB" />
+        <path d="M 318 381 C 318 364 331 353 349 353 H 356" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" />
+        <line x1="376" y1="353" x2="383" y2="353" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" />
+      </g>
+      <path d="M 282 380 A 60 60 0 0 1 342 320 H 658 A 60 60 0 0 1 718 380 V 414 A 12 12 0 0 1 706 426 H 294 A 12 12 0 0 1 282 414 Z" fill="none" stroke="#3B2361" stroke-width="11" stroke-linejoin="round" />
+    </g>
+
+    
+    <g id="box-clasp">
+      <rect x="462" y="394" width="76" height="72" rx="18" ry="18" fill="#FEE3D5" />
+      <g clip-path="url(#clasp-clip-3)">
+        <path d="M 462 466 V 394 H 538 V 405 H 474 V 466 Z" fill="#FFF6F0" />
+        <path d="M 526 394 H 538 V 466 H 462 V 455 H 526 Z" fill="#E4CBD4" />
+      </g>
+      <rect x="462" y="394" width="76" height="72" rx="18" ry="18" fill="none" stroke="#3B2361" stroke-width="11" stroke-linejoin="round" />
+    </g>
+  </g>
+
+  
+  <text x="382" y="232" class="logo-text">PaedsKit</text>
+</svg>
